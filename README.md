@@ -8,7 +8,10 @@
 
 | 文件 | 主題 | 標籤 |
 |------|------|------|
-| [home-directory.md](./home-directory.md) | 家目錄跨平台分析（Linux/macOS/Windows） | `#filesystem` `#home-directory` |
+| [home-directory.md](./home-directory.md) | 家目錄跨平台分析（Linux/macOS/Windows） | `#filesystem` `#home-directory` `#cross-platform` |
+| [process-management.md](./process-management.md) | 行程管理（Process, Thread, IPC, Scheduling） | `#process` `#scheduling` `#ipc` `#thread` |
+| [filesystem-hierarchy.md](./filesystem-hierarchy.md) | 檔案系統層級（FHS, macOS, Windows, Known Folders） | `#filesystem` `#hierarchy` `#fhs` `#directory-structure` |
+| [memory-management.md](./memory-management.md) | 記憶體管理（Virtual Memory, Paging, NUMA, Swap） | `#memory` `#virtual-memory` `#paging` `#mmu` |
 
 ## 撰寫規範
 
